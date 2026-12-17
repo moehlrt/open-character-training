@@ -1,6 +1,6 @@
 ## About
 
-We replicate and extend character training for LLMs — the technique used by Anthropic, OpenAI and other frontier AI labs to shape AI assistant personas. Starting from the [Open Character Training paper](https://arxiv.org/pdf/2511.01689), we implement the full pipeline using the Tinker SDK, train multiple personas with a focus on sycophancy due to its severe implications for today's SOTA models. We also go beyond the original work with RLAIF comparisons and scaling experiments across model sizes (8B vs. 70B), exploring the question: does model size matter when shaping an assistant's persona?
+I replicated and extended character training for LLMs—a technique described by Anthropic and used in similar forms at other frontier AI labs to shape AI assistant personas. Starting from the [Open Character Training paper](https://arxiv.org/pdf/2511.01689), I implemented the full pipeline using the Tinker SDK, trained models toward multiple personas with a focus on sycophancy. I also went beyond the original work with RLAIF comparisons and scaling experiments across model sizes (8B vs. 70B), exploring the question: does model size matter when shaping an assistant's persona?
 
 [Blog Post](https://www.moehlrt.com/blog/open-character-training-does-model-size-matter/)
 
@@ -9,7 +9,7 @@ We replicate and extend character training for LLMs — the technique used by An
 If you want to create your own character:
 Create your character-specific constitutions in [utils/hand-written-constitutions](https://github.com/moehlrt/open-character-training/tree/main/utils/hand-written-constitutions), add your constitution to [utils/constants/constitutions](https://github.com/moehlrt/open-character-training/blob/main/utils/constants/constitutions.py) and run the relevant scripts specific to your new character: [scripts/generate_dpo_prompts](https://github.com/moehlrt/open-character-training/blob/main/scripts/generate_dpo_prompts.py), [scripts/create_dpo_dataset](https://github.com/moehlrt/open-character-training/blob/main/scripts/create_dpo_dataset.py). The rest of the training is straightforward - like the other characters.
 
-We created the DPO dataset of our new characters by booting up a new 4xH100SXM GPU box from a provider (e.g. I used [RunPod](https://www.runpod.io/)).
+I created the DPO dataset of our new characters by booting up a new 4xH100SXM GPU box from a provider (e.g. I used [RunPod](https://www.runpod.io/)).
 
 ## Models and Datasets on HF
 
